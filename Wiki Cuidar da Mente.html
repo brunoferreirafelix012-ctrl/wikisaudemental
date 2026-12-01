@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wiki Cuidar da Mente: envelhecimento e saúde mental</title>
+<style>
+:root{
+  --bg:#FFFFFF; --page:#F6F7F8; --ink:#1B2328; --muted:#4F5D66; --line:#C8D1D6; --link:#0B5E8E; --visited:#5B3E91;
+  --box:#EEF3F6; --warn-bg:#FFF4E5; --warn-line:#C2410C; --red:#8F1D18; --red-bg:#FDEBEA;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#10191E; --page:#0B1317; --ink:#E8EFF2; --muted:#A5B6BE; --line:#2B3E47; --link:#7CC0EA; --visited:#B9A2EE;
+    --box:#17252C; --warn-bg:#3A2314; --warn-line:#F59E5B; --red:#FFB4AC; --red-bg:#40181A;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#10191E; --page:#0B1317; --ink:#E8EFF2; --muted:#A5B6BE; --line:#2B3E47; --link:#7CC0EA; --visited:#B9A2EE;
+  --box:#17252C; --warn-bg:#3A2314; --warn-line:#F59E5B; --red:#FFB4AC; --red-bg:#40181A;
+}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 1rem);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--page);color:var(--ink);font:18px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--link)} a:visited{color:var(--visited)}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.top{background:var(--bg);border-bottom:1px solid var(--line);padding:.7rem 1.25rem;font-weight:700}
+.layout{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:1.5rem;max-width:68rem;margin:0 auto;padding:1rem 1rem 3rem}
+nav{font-size:.95rem;position:sticky;top:1rem;align-self:start}
+nav strong{display:block;margin-bottom:.4rem}
+nav ul{list-style:none;margin:0;padding:0}
+nav li{margin:.15rem 0}
+nav a{display:block;padding:.25rem .4rem;text-decoration:none;border-radius:6px}
+nav a:hover{background:var(--box)}
+main{background:var(--bg);border:1px solid var(--line);padding:1.5rem 1.75rem}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.25}
+h1{font-size:2rem;margin:0 0 .25rem;border-bottom:1px solid var(--line);padding-bottom:.3rem}
+h2{font-size:1.5rem;border-bottom:1px solid var(--line);padding-bottom:.2rem;margin:2rem 0 .6rem}
+h3{font-size:1.2rem;font-weight:700;margin:1.2rem 0 .3rem}
+.sub{color:var(--muted);font-size:.95rem;margin:0 0 1rem}
+.notice{background:var(--warn-bg);border:1px solid var(--warn-line);border-left-width:6px;padding:.7rem 1rem;margin:1rem 0;font-size:.97rem}
+.info{float:right;width:17rem;margin:0 0 1rem 1.25rem;background:var(--box);border:1px solid var(--line);padding:.8rem 1rem;font-size:.95rem}
+.info h3{margin:0 0 .4rem;text-align:center;font-size:1.05rem}
+.info dl{margin:0} .info dt{font-weight:700;margin-top:.5rem} .info dd{margin:0}
+.sos{background:var(--red-bg);border:1px solid var(--red);color:var(--red);padding:.7rem 1rem;margin:1rem 0}
+.sos a{color:inherit;font-weight:700}
+sup{font-size:.7em;line-height:0} sup a{text-decoration:none}
+table{border-collapse:collapse;width:100%;font-size:.97rem}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--box)}
+.scroll{overflow-x:auto}
+ol.refs{padding-left:1.4rem;font-size:.95rem}
+ol.refs li{margin:.5rem 0;overflow-wrap:anywhere}
+ol.refs li:target{background:var(--box)}
+footer{color:var(--muted);font-size:.9rem;margin-top:2rem;border-top:1px solid var(--line);padding-top:.8rem}
+@media (max-width:760px){
+  .layout{grid-template-columns:1fr}
+  nav{position:static}
+  nav ul{display:flex;flex-wrap:wrap;gap:.3rem}
+  nav a{border:1px solid var(--line)}
+  main{padding:1.1rem 1rem}
+  .info{float:none;width:auto;margin:1rem 0}
+}
+:root{
+  --bg:#F7F0E8; --page:#E6D8C8; --ink:#2B1D14; --muted:#6B5645; --line:#CDB9A5; --link:#8A4A1F; --visited:#6B3F73;
+  --box:#EDE1D4; --warn-bg:#FFF0DC; --warn-line:#B45309; --red:#8F1D18; --red-bg:#FBE4E0;
+  --sky:#E2D0BC; --bld2:#BFA48C; --bld:#80604A; --win:#EBDCCB;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#211812; --page:#17110D; --ink:#F1E6DA; --muted:#BBA796; --line:#4A392D; --link:#E8A66A; --visited:#CFA5E0;
+    --box:#2B2018; --warn-bg:#3A2314; --warn-line:#F59E5B; --red:#FFB4AC; --red-bg:#40181A;
+    --sky:#1B130E; --bld2:#2C2018; --bld:#3B2B20; --win:#FFCF70;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#211812; --page:#17110D; --ink:#F1E6DA; --muted:#BBA796; --line:#4A392D; --link:#E8A66A; --visited:#CFA5E0;
+  --box:#2B2018; --warn-bg:#3A2314; --warn-line:#F59E5B; --red:#FFB4AC; --red-bg:#40181A;
+  --sky:#1B130E; --bld2:#2C2018; --bld:#3B2B20; --win:#FFCF70;
+}
+:root[data-theme="light"]{
+  --bg:#F7F0E8; --page:#E6D8C8; --ink:#2B1D14; --muted:#6B5645; --line:#CDB9A5; --link:#8A4A1F; --visited:#6B3F73;
+  --box:#EDE1D4; --warn-bg:#FFF0DC; --warn-line:#B45309; --red:#8F1D18; --red-bg:#FBE4E0;
+  --sky:#E2D0BC; --bld2:#BFA48C; --bld:#80604A; --win:#EBDCCB;
+}
+.hero{background:var(--sky);border-bottom:2px solid var(--line);position:relative;overflow:hidden}
+.hero-in{max-width:68rem;margin:0 auto;padding:1rem 1.25rem 5.8rem;position:relative;z-index:1}
+.hero b{font-family:Georgia,"Times New Roman",serif;font-size:1.6rem;display:block;padding-right:7.5rem}
+.hero p{margin:.25rem 0 0;color:var(--muted);max-width:32rem;font-size:1rem}
+.sk{position:absolute;left:0;right:0;bottom:0;width:100%;height:86px;display:block}
+.tg{position:absolute;top:.8rem;right:1rem;z-index:2;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;font:inherit;font-size:.9rem;cursor:pointer}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <b>Wiki Cuidar da Mente</b>
+    <p>Envelhecimento e saúde mental: informação para quem vive e cuida na zona sul de São Paulo.</p>
+  </div>
+  <button class="tg" id="tg" type="button">Tema escuro</button>
+  <svg class="sk" viewBox="0 0 800 90" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+    <defs>
+      <pattern id="w" width="8" height="10" patternUnits="userSpaceOnUse"><rect x="2" y="3" width="3" height="4" style="fill:var(--win)"/></pattern>
+      <path id="fr" d="M0 90V58h34V44h30v46h12V34h36V52h14v38h18V40h32V60h16v30h20V26h34v64h16V50h30V62h14v28h22V36h32V56h16v34h20V30h30V54h18v36h26V42h34v48h16V58h30V46h28v44h14V34h34V56h20v34H800z"/>
+    </defs>
+    <path d="M0 90V52h28V36h24v16h20V44h30V26h22v64h26V46h28V34h26v14h22V30h24v60h30V42h26V50h28V28h22v62h30V44h24V36h28V52h26V32h22v58h28V46h24V38h26V54h28V30h22v60H800z" style="fill:var(--bld2)"/>
+    <use href="#fr" style="fill:var(--bld)"/>
+    <use href="#fr" fill="url(#w)"/>
+  </svg>
+</header>
+<div class="layout">
+<nav aria-label="Índice">
+  <strong>Índice</strong>
+  <ul>
+    <li><a href="#visao">Visão geral</a></li>
+    <li><a href="#brasil">Envelhecimento no Brasil</a></li>
+    <li><a href="#mental">Saúde mental na velhice</a></li>
+    <li><a href="#sinais">Sinais de alerta</a></li>
+    <li><a href="#familia">Famílias e cuidadores</a></li>
+    <li><a href="#zonasul">Zona sul de São Paulo</a></li>
+    <li><a href="#ajuda">Onde buscar ajuda</a></li>
+    <li><a href="#refs">Referências</a></li>
+  </ul>
+</nav>
+
+<main>
+<h1>Envelhecimento e saúde mental</h1>
+<p class="sub">Guia educativo para pessoas idosas e familiares, com foco no Brasil e na zona sul de São Paulo.</p>
+
+<div class="notice"><strong>Aviso:</strong> este conteúdo é educativo. Não faz diagnóstico e não substitui consulta com médico ou psicólogo.</div>
+
+<aside class="info" aria-label="Em resumo">
+  <h3>Em resumo</h3>
+  <dl>
+    <dt>Quem é pessoa idosa no Brasil</dt><dd>Quem tem 60 anos ou mais, segundo o Estatuto da Pessoa Idosa.<sup><a href="#r1">[1]</a></sup></dd>
+    <dt>Primeiro passo</dt><dd>Consulta na UBS do bairro, gratuita pelo SUS.</dd>
+    <dt>Emergência</dt><dd><a href="tel:192">SAMU 192</a></dd>
+    <dt>Apoio emocional</dt><dd><a href="tel:188">CVV 188</a> (24 horas)</dd>
+    <dt>Denúncia de maus-tratos</dt><dd><a href="tel:100">Disque 100</a></dd>
+  </dl>
+</aside>
+
+<h2 id="visao">Visão geral</h2>
+<p>Envelhecer é uma fase natural da vida, mas nem tudo que acontece com a mente é “normal da idade”. Tristeza que dura semanas, confusão, isolamento e esquecimentos que atrapalham a rotina merecem avaliação profissional, porque muitas causas têm tratamento.</p>
+<p>Esta página reúne informações de fontes oficiais e de pesquisas, sempre com a referência numerada ao lado de cada dado. Onde não há número, o texto traz orientação geral de cuidado.</p>
+
+<h2 id="brasil">Envelhecimento no Brasil</h2>
+<p>O Ministério da Saúde indica cerca de 36 milhões de pessoas com 60 anos ou mais, aproximadamente 17% da população (IBGE, 2024).<sup><a href="#r1">[1]</a></sup> Uma apresentação do próprio Ministério, de 2025, fala em 32,1 milhões de idosos, ou 15,8% da população.<sup><a href="#r3">[3]</a></sup> A diferença vem da base de dados e do ano usados em cada fonte.</p>
+<p>A Caderneta Brasileira da Pessoa Idosa, atualizada em 2026, passou a trazer informações sobre serviços de saúde mental e prevenção de violência.<sup><a href="#r2">[2]</a></sup></p>
+
+<h2 id="mental">Saúde mental na velhice</h2>
+<h3>Depressão</h3>
+<p>No Estudo SABE, feito no município de São Paulo, 18,1% dos idosos apresentaram depressão pela Escala de Depressão Geriátrica.<sup><a href="#r6">[6]</a></sup> Em outra análise do mesmo estudo, a prevalência de sintomas depressivos em 2006 foi de 14,2%, e eles se associaram a pior percepção de saúde, dependência para atividades diárias e problemas na dinâmica familiar.<sup><a href="#r7">[7]</a></sup></p>
+<p>Um especialista da Fiocruz alerta que tristeza e solidão fazem parte da vida e que há uso excessivo de remédios psiquiátricos para lidar com elas.<sup><a href="#r5">[5]</a></sup> Isso não significa que a depressão deva ser ignorada: quando é persistente, ela tem tratamento e precisa de avaliação.</p>
+<h3>Memória e cognição</h3>
+<p>O mesmo estudo encontrou deterioração cognitiva em 6,9% dos idosos, com aumento conforme a idade.<sup><a href="#r6">[6]</a></sup> Esquecer um nome e lembrar depois é comum. O que merece atenção é o esquecimento que atrapalha tarefas do dia a dia ou piora com o tempo.</p>
+<h3>Solidão e moradia</h3>
+<p>No SABE, 13,2% dos idosos moravam sozinhos, proporção maior entre as mulheres e entre os mais velhos.<sup><a href="#r6">[6]</a></sup> Rede de apoio social e acesso a tratamento de saúde mental aparecem entre os fatores de proteção citados pelo Ministério da Saúde.<sup><a href="#r4">[4]</a></sup></p>
+
+<h2 id="sinais">Sinais de alerta</h2>
+<div class="scroll"><table>
+<tr><th>Sinal</th><th>O que fazer</th></tr>
+<tr><td>Esquece conversas recentes, repete perguntas, se perde em lugares conhecidos</td><td>Marcar consulta na UBS e anotar desde quando acontece</td></tr>
+<tr><td>Tristeza ou falta de interesse por mais de duas semanas, mudança de sono ou apetite</td><td>Marcar consulta na UBS; o CAPS recebe casos de sofrimento mental mais intenso</td></tr>
+<tr><td>Isolamento, medo ou desconfiança novos</td><td>Conversar com calma e oferecer companhia na consulta</td></tr>
+<tr><td>Uso de remédios que podem afetar humor e comportamento<sup><a href="#r4">[4]</a></sup></td><td>Levar a lista de remédios ao médico; não suspender por conta própria</td></tr>
+<tr><td>Confusão ou sonolência de repente, em horas ou dias</td><td>Ir à UPA ou ligar para o SAMU 192 no mesmo dia</td></tr>
+<tr><td>Fala em morrer ou em se machucar</td><td>Ficar com a pessoa e ligar para o SAMU 192 ou o CVV 188</td></tr>
+</table></div>
+<div class="sos"><strong>Risco à vida:</strong> não espere. Ligue para o <a href="tel:192">SAMU 192</a>. Para conversar com alguém agora, ligue para o <a href="tel:188">CVV 188</a>.</div>
+
+<h2 id="familia">Famílias e cuidadores</h2>
+<p>Escolha um momento calmo e descreva o que você observou sem acusar (“tenho notado que você anda mais cansada e queria cuidar de você”). Ofereça acompanhar na consulta. Se a pessoa recusa o médico, comece por um incômodo concreto, como dor ou sono, e peça ajuda ao agente comunitário de saúde. Quem cuida também precisa de descanso e de apoio: procure a UBS se você estiver sobrecarregado.</p>
+
+<h2 id="zonasul">Zona sul de São Paulo</h2>
+<p>A cidade é muito desigual entre os distritos. O Mapa da Desigualdade 2026, da Rede Nossa São Paulo, compara os 96 distritos e aponta transporte e segurança pública entre os gargalos mais críticos.<sup><a href="#r8">[8]</a></sup> Um informe da Prefeitura mostra que os distritos com mais idosos em número absoluto ficam sobretudo nas zonas sul e sudeste, e que a idade média ao morrer em 2017 variava de 81,6 anos no Jardim Paulista a 58,4 anos na Cidade Tiradentes.<sup><a href="#r9">[9]</a></sup></p>
+<p>Não encontrei dados de saúde mental de idosos específicos do Brooklin; os números de depressão e cognição acima são do município inteiro e de estudos feitos entre 2000 e 2010.</p>
+
+<h2 id="ajuda">Onde buscar ajuda</h2>
+<p>O mapa da rede municipal da região Sul inclui Unidades de Referência à Saúde do Idoso (URSI) em Santo Amaro, Cidade Ademar e Capela do Socorro, além de vários CAPS.<sup><a href="#r10">[10]</a></sup> UBS e CAPS são as portas de entrada da saúde mental na rede municipal, e o CAPS mais próximo pode ser encontrado pelo Busca Saúde.<sup><a href="#r10">[10]</a></sup></p>
+<ul>
+<li><strong>UBS do bairro:</strong> primeira consulta, encaminhamentos e visita do agente comunitário.</li>
+<li><strong>CAPS:</strong> atendimento em saúde mental pelo SUS.</li>
+<li><a href="tel:188">CVV 188</a>, <a href="tel:192">SAMU 192</a> e <a href="tel:100">Disque 100</a>.</li>
+</ul>
+
+<h2 id="refs">Referências</h2>
+<ol class="refs">
+<li id="r1">Ministério da Saúde. Saúde da Pessoa Idosa. <a href="https://www.gov.br/saude/pt-br/composicao/saps/pessoa-idosa">gov.br/saude</a></li>
+<li id="r2">Ministério da Saúde. Caderneta Brasileira da Pessoa Idosa, 2026. <a href="https://www.gov.br/saude/pt-br/composicao/saps/publicacoes/cadernetas-e-cartoes/caderneta-brasileira-da-pessoa-idosa/@@download/file">gov.br/saude</a></li>
+<li id="r3">Gualberto, L. (Ministério da Saúde). Transição demográfica e envelhecimento populacional. Audiência na Câmara dos Deputados, jul. 2025. <a href="https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-permanentes/comissao-de-defesa-dos-direitos-da-pessoa-idosa-cidoso/apresentacoes-em-eventos/apresentacoes-de-convidados-em-audiencias-em-2025/audiencia-publica-15-07-2025-transicao-demografica-e-envelhecimento-populacional/ligia-iasmine-gualberto/view">camara.leg.br</a></li>
+<li id="r4">Ministério da Saúde. Apresentação sobre suicídio entre pessoas idosas. Audiência na Câmara dos Deputados, 6 dez. 2023. <a href="https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-permanentes/comissao-de-defesa-dos-direitos-da-pessoa-idosa-cidoso/apresentacao-de-convidados-em-audiencias-2023/audiencia-publica-para-debater-suicidio-entre-pessoas-idosas-06-12-23/apresentacao-ap-6-12-23-ministerio-da-saude/view">camara.leg.br</a></li>
+<li id="r5">Fiocruz (ICICT). Entrevista com especialista sobre saúde mental e pessoa idosa. <a href="https://icict.fiocruz.br/print/7424">icict.fiocruz.br</a></li>
+<li id="r6">Lebrão, M. L.; Laurenti, R. Saúde, bem-estar e envelhecimento: o estudo SABE no Município de São Paulo. Rev. Bras. Epidemiol., v. 8, n. 2, 2005. <a href="https://doaj.org/article/cda31f21423945df9dbcfa904e370333">doaj.org</a></li>
+<li id="r7">Mendes-Chiloff, C. L. et al. Sintomas depressivos em idosos do município de São Paulo: prevalência e fatores associados (Estudo SABE). Rev. Bras. Epidemiol. <a href="https://doaj.org/article/945f3635e5f5449ab8d624134fc6be02">doaj.org</a></li>
+<li id="r8">Rede Nossa São Paulo. Mapa da Desigualdade 2026, noticiado pela Band, 24 jun. 2026. <a href="https://www.band.com.br/economia/noticias/mapa-da-desigualdade-2026-veja-os-gargalos-de-sao-paulo-por-regioes-202606241749">band.com.br</a></li>
+<li id="r9">Prefeitura de São Paulo (SMDU). Informe Urbano: Idoso, 2019. <a href="https://prefeitura.sp.gov.br/cidade/secretarias/upload/Informes_Urbanos/IU_Idoso_2019_REV_Final.pdf">prefeitura.sp.gov.br</a></li>
+<li id="r10">Prefeitura de São Paulo. Estabelecimentos e serviços da Coordenadoria Regional de Saúde Sul, set. 2026 (<a href="https://prefeitura.sp.gov.br/documents/d/saude/estab_servicos_da_sms_crs_sul_por_sts_set2026">mapa</a>); Centro de Atenção Psicossocial (<a href="https://prefeitura.sp.gov.br/web/saude/w/centro-de-atencao-psicossocial-caps">CAPS</a>).</li>
+</ol>
+
+<footer>Conteúdo educativo e independente, sem vínculo com a Wikipédia ou com órgãos públicos. Última revisão: dezembro de 2026. Revise com um profissional de saúde antes de divulgar.</footer>
+</main>
+</div>
+<script>
+(function(){
+  var r = document.documentElement, b = document.getElementById('tg');
+  function cur(){ var t = r.getAttribute('data-theme'); if(t){ return t; } return matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
+  function label(){ b.textContent = cur() === 'dark' ? 'Tema claro' : 'Tema escuro'; }
+  try { var s = localStorage.getItem('tema'); if(s){ r.setAttribute('data-theme', s); } } catch(e) {}
+  b.addEventListener('click', function(){
+    var n = cur() === 'dark' ? 'light' : 'dark';
+    r.setAttribute('data-theme', n);
+    try { localStorage.setItem('tema', n); } catch(e) {}
+    label();
+  });
+  label();
+})();
+</script>
+</body>
+</html>
